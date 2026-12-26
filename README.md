@@ -1,4 +1,4 @@
-# 校园网代理检查（CampusProxyCheck）
+# NCWU 校园网代理检查（NCWUCampusProxyCheck）
 
 Windows 小工具：连接校园网前检查系统代理状态；当代理开启且连着校园网 Wi-Fi（SSID 为 `NCWU`）时，立即断开该 Wi-Fi 并把窗口置顶变红。
 
